@@ -1,10 +1,10 @@
 # PXYAPPS 量化开源项目体验站
 
-[English](README.en.md) | [在线项目目录](https://pxy.xyz.hr/apps) | [DAA](https://pxy.xyz.hr/apps/daa/) | [预测市场](https://pxy.xyz.hr/apps/plmk/) | [智能期货](https://pxy.xyz.hr/futures-app/)
+[English](README.en.md) | [在线项目目录](https://pxy.xyz.hr/apps) | [DAA](https://pxy.xyz.hr/apps/daa/) | [预测市场](https://pxy.xyz.hr/apps/plmk/) | [智能期货](https://pxy.xyz.hr/futures-app/) | [股票投研](https://pxy.xyz.hr/apps/gupiaotouyan/)
 
 PXYAPPS 持续部署经过筛选、兼容性检查和二次开发的量化开源项目，用可访问的在线实例展示量化系统部署、数据适配和定制开发能力。
 
-> 当前开放 DAA、预测市场量化终端和智能期货均线。首次进入体验项目需要注册或登录；DAA 的分析、回测等有成本操作，每个账号每天提供 3 次免费体验额度。
+> 当前开放 DAA、预测市场量化终端、智能期货均线和股票投研。首次进入体验项目需要注册或登录；DAA 的分析、回测等有成本操作，每个账号每天提供 3 次免费体验额度。
 
 ## 当前项目
 
@@ -39,6 +39,14 @@ PXYAPPS 持续部署经过筛选、兼容性检查和二次开发的量化开源
 PXYFUTURES 是 PIXIUYUAN 自研的国内期货多周期均线与趋势看板。在线版本使用主平台登录态隔离每名用户的合约配置，并提供行情状态、均线参数和周期备注等功能。
 
 公开入口不允许修改服务器全局行情凭据。需要指定行情源、交易接口、品种规则、信号逻辑或独立部署时，可以联系定制开发。
+
+### 股票投研
+
+[立即体验](https://pxy.xyz.hr/apps/gupiaotouyan/) · [浏览项目目录](https://pxy.xyz.hr/apps)
+
+股票投研是基于 Vibe-Research 独立部署的 A 股、美股与港股研究看板，提供市场复盘、个股行情、估值、财务、资讯、持仓、研报管理和 AI 分析。在线版本使用主平台登录态隔离每名用户的持仓、研报和研究记录。
+
+该实例用于展示投研系统部署、认证隔离和二次开发能力。需要接入特定模型、数据接口、分析框架或独立服务器时，可以联系定制开发。
 
 ## 定制开发
 

@@ -1,10 +1,10 @@
 # PXYAPPS Quant Open-Source Demo Hub
 
-[中文](README.md) | [Project catalog](https://pxy.xyz.hr/apps) | [DAA](https://pxy.xyz.hr/apps/daa/) | [Prediction markets](https://pxy.xyz.hr/apps/plmk/) | [Futures](https://pxy.xyz.hr/futures-app/)
+[中文](README.md) | [Project catalog](https://pxy.xyz.hr/apps) | [DAA](https://pxy.xyz.hr/apps/daa/) | [Prediction markets](https://pxy.xyz.hr/apps/plmk/) | [Futures](https://pxy.xyz.hr/futures-app/) | [Stock research](https://pxy.xyz.hr/apps/gupiaotouyan/)
 
 PXYAPPS hosts selected and adapted open-source quantitative trading applications. The live instances demonstrate deployment, data integration, secondary development, and custom engineering capabilities.
 
-DAA, the prediction-market terminal, and the futures moving-average dashboard are currently available. Registration is required before launching an application. Each account receives three free daily actions for cost-bearing DAA analysis and backtesting features.
+DAA, the prediction-market terminal, the futures moving-average dashboard, and the stock-research workspace are currently available. Registration is required before launching an application. Each account receives three free daily actions for cost-bearing DAA analysis and backtesting features.
 
 ## DAA A-Share Terminal
 
@@ -25,6 +25,12 @@ The public instance shows prediction-market data, paper market-making status, si
 [Try it](https://pxy.xyz.hr/futures-app/) · [Browse the catalog](https://pxy.xyz.hr/apps)
 
 PXYFUTURES is a PIXIUYUAN-developed dashboard for multi-timeframe moving averages and trend state in Chinese futures markets. Platform login isolates each user's contract configuration. The public gateway blocks changes to server-wide market-data credentials.
+
+## Stock Research
+
+[Try it](https://pxy.xyz.hr/apps/gupiaotouyan/) · [Browse the catalog](https://pxy.xyz.hr/apps)
+
+The stock-research workspace is an independent Vibe-Research deployment for China A-shares, U.S. stocks, and Hong Kong stocks. It includes market review, quotes, valuation, financials, news, portfolios, report management, and AI-assisted research. Platform login isolates each user's portfolio, reports, and research records.
 
 ## Custom Development
 
