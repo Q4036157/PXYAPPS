@@ -1,10 +1,10 @@
 # PXYAPPS Quant Open-Source Demo Hub
 
-[中文](README.md) | [Project catalog](https://pxy.xyz.hr/apps) | [Try DAA](https://pxy.xyz.hr/apps/daa/)
+[中文](README.md) | [Project catalog](https://pxy.xyz.hr/apps) | [DAA](https://pxy.xyz.hr/apps/daa/) | [Prediction markets](https://pxy.xyz.hr/apps/plmk/) | [Futures](https://pxy.xyz.hr/futures-app/)
 
 PXYAPPS hosts selected and adapted open-source quantitative trading applications. The live instances demonstrate deployment, data integration, secondary development, and custom engineering capabilities.
 
-DAA is currently the only public demo. Registration is required before launching the application. Each account receives three free daily actions for cost-bearing analysis and backtesting features.
+DAA, the prediction-market terminal, and the futures moving-average dashboard are currently available. Registration is required before launching an application. Each account receives three free daily actions for cost-bearing DAA analysis and backtesting features.
 
 ## DAA A-Share Terminal
 
@@ -13,6 +13,18 @@ DAA is currently the only public demo. Registration is required before launching
 The current demo includes market dashboards, watchlists, screening, strategy backtesting, stock and sector analysis, valuation analysis, limit-up ladders, and monitoring tools.
 
 The shared instance is intended for evaluation and may not retain user settings or task data permanently. Dedicated deployment, longer history, custom data integrations, and business-specific features are available as custom development services.
+
+## Prediction Market Terminal
+
+[Try it](https://pxy.xyz.hr/apps/plmk/) · [Browse the catalog](https://pxy.xyz.hr/apps)
+
+The public instance shows prediction-market data, paper market-making status, simulated fills, and model statistics. It is fixed to read-only `PAPER` mode. Visitor credentials, bot controls, cancellations, configuration changes, and order actions are not exposed.
+
+## Futures Moving Averages
+
+[Try it](https://pxy.xyz.hr/futures-app/) · [Browse the catalog](https://pxy.xyz.hr/apps)
+
+PXYFUTURES is a PIXIUYUAN-developed dashboard for multi-timeframe moving averages and trend state in Chinese futures markets. Platform login isolates each user's contract configuration. The public gateway blocks changes to server-wide market-data credentials.
 
 ## Custom Development
 
@@ -24,9 +36,9 @@ Quantitative trading software development covers strategies, screeners, backtest
 
 ## Attribution and Independence
 
-The DAA demo is an independent deployment and adaptation based on [TickFlow Stock Panel](https://github.com/shy3130/tickflow-stock-panel) and related TickFlow components. PXYAPPS and PIXIUYUAN are not affiliated with or operated by the upstream project. Names and trademarks belong to their respective owners.
+The DAA demo is an independent deployment and adaptation based on [TickFlow Stock Panel](https://github.com/shy3130/tickflow-stock-panel) and related TickFlow components. The prediction-market demo is independently deployed from related open-source components and a locally extended build. PXYAPPS and PIXIUYUAN are not affiliated with or operated by third-party upstream projects. Names and trademarks belong to their respective owners.
 
-This repository contains only the public catalog, presentation assets, and documentation. It does not include DAA business source code, private data services, infrastructure configuration, credentials, or user data. Third-party projects remain governed by their own licenses and attribution requirements.
+This repository contains only the public catalog, presentation assets, and documentation. It does not include business source code, private data services, infrastructure configuration, credentials, or user data. Third-party projects remain governed by their own licenses and attribution requirements.
 
 ## Risk Notice
 
