@@ -1,9 +1,11 @@
-schema_version: 1
+schema_version: 2
 
 id: example-app
 name: Example Quant App
 summary: A short description of the live quantitative trading demo.
 status: planned
+lifecycle: public_demo
+visibility: registered_users
 
 links:
   demo: https://example.com/apps/example-app/
@@ -18,6 +20,18 @@ experience:
   registration_required: true
   free_daily_actions: 3
   persistent_storage: false
+  availability: best_effort
+
+release:
+  version_label: latest-verified
+  updated_at: YYYY-MM-DDTHH:MM:SSZ
+
+development_preview:
+  offered: false
+  access: customer_allowlist
+  update_policy: committed_revisions
+  search_indexing: disabled
+  final_delivery: false
 
 capabilities:
   - market dashboard
