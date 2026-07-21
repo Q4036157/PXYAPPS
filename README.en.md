@@ -6,7 +6,7 @@ PXYAPPS hosts selected and adapted open-source quantitative trading applications
 
 DAA, the prediction-market terminal, the futures moving-average dashboard, and the stock-research workspace are currently available. Registration is required before launching an application. Each account receives three free daily actions for cost-bearing DAA analysis and backtesting features.
 
-Selected custom projects may also provide controlled development previews to authorized clients. These previews update from committed revisions and may restart or contain unfinished interfaces. They show implementation progress and requirement alignment; they are not final deliverables or production services. See the [development preview guide](docs/DEVELOPMENT_PREVIEWS.en.md) for the access, update, data, and delivery boundaries.
+Selected custom projects may also provide a shared preview to authorized clients. The developer and authorized clients view the same preview instance, which updates as saved changes are rebuilt or reloaded. It may restart or contain unfinished interfaces. A shared preview shows implementation progress and requirement alignment; it is not a final deliverable or production service. See the [development preview guide](docs/DEVELOPMENT_PREVIEWS.en.md) for the access, update, data, and delivery boundaries.
 
 ## DAA A-Share Terminal
 

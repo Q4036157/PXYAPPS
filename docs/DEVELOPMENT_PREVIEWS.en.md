@@ -4,17 +4,16 @@ In addition to public demos, PXYAPPS can provide controlled previews for active 
 
 ## Preview Types
 
-| Type | Audience | Update method | Expected state |
+| Environment | Audience | Update method | Expected state |
 | --- | --- | --- | --- |
-| Developer live environment | Developer only | Updates after a file is saved | Debugging, interruptions, and temporary errors are expected |
-| Client preview | Authorized clients | Updates after a committed revision is built | Progress is visible; short restarts may occur |
-| Public demo | Registered users | Uses the latest checked revision | Main evaluation flows should remain available |
+| Shared `preview` | Developer and authorized clients | Reloads or rebuilds after saved changes | Debugging, unfinished work, and temporary errors are expected |
+| `public_demo` | Registered users | Uses the latest checked commit | Main evaluation flows should remain available |
 
-Clients do not connect directly to the developer's live debugging server. A client preview is built from a committed revision so the displayed version can be identified, diagnosed, and restored to the latest usable state.
+The developer and authorized clients access the same shared preview instance, so they see the same code state, build identifier, and update time. A build watcher generates the shared frontend output without exposing a development debugging server to clients. A preview may contain uncommitted changes and displays its base commit, dirty state, build identifier, and update time. The public demo uses only a committed revision that passed checks.
 
 ## Access and Privacy
 
-- Client previews validate both the signed-in account and project permission.
+- Shared previews validate both the signed-in account and project permission.
 - An unlisted URL is not an access-control mechanism.
 - Preview pages are excluded from search indexing. Client names, requirements, and preview addresses are not listed in the public catalog.
 - Code branches, configuration, uploaded files, databases, and task results are isolated between clients.
@@ -24,7 +23,7 @@ Do not submit real exchange, broker, MT4/MT5, or wallet credentials to a preview
 
 ## Updates and Feedback
 
-A preview may display a version label or short commit identifier and update time. If a new revision fails to build or pass checks, the entry may continue serving the latest successful version. Useful feedback includes:
+A preview displays its base commit, dirty state, build identifier, and update time. If a saved change fails to reload or build, the page should show the failed update state while the public demo continues serving its latest successful commit. Useful feedback includes:
 
 - The preview version and time of the issue.
 - Steps taken and the expected result.

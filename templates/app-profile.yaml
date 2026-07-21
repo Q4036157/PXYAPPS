@@ -26,10 +26,12 @@ release:
   version_label: latest-verified
   updated_at: YYYY-MM-DDTHH:MM:SSZ
 
-development_preview:
+preview:
   offered: false
   access: customer_allowlist
-  update_policy: committed_revisions
+  shared_with_developer: true
+  update_policy: saved_changes
+  version_indicator: base_commit_dirty_build_time
   search_indexing: disabled
   final_delivery: false
 
