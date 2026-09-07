@@ -4,20 +4,11 @@ Copyright 2026 PIXIUYUAN
 This repository contains original public catalog content, documentation,
 and presentation material licensed under the Apache License, Version 2.0.
 
-Some catalog entries are independent deployments or adaptations of public
-upstream projects, including:
-
-- TickFlow Stock Panel: https://github.com/shy3130/tickflow-stock-panel
-- Vibe-Research: https://github.com/simonlin1212/Vibe-Research
-- NOFX: https://github.com/NoFxAiOS/nofx
-- Vibe-Trading: https://github.com/HKUDS/Vibe-Trading
-- RD-Agent: https://github.com/microsoft/RD-Agent
-- Qlib: https://github.com/microsoft/qlib
-
-Their names, trademarks, source code, documentation, and other materials
-remain subject to the rights and licenses of their respective owners.
-Listing a project does not imply upstream affiliation, endorsement, or
-official operation.
+Some catalog entries use third-party components. Their names, trademarks,
+source code, documentation, and other materials remain subject to the rights,
+licenses, and service terms of their respective owners. Dependency inventory,
+license texts, required notices, and distribution records are maintained with
+the corresponding application source and private operations records.
 
 No third-party application source code, private data service, credential,
 or production infrastructure configuration is distributed in this repository.

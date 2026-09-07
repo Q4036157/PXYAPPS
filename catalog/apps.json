@@ -14,34 +14,28 @@
       "name": "DAA 智能 A 股",
       "summary": "A 股行情、选股、回测、估值与监控",
       "status": "online",
-      "url": "https://pxy.xyz.hr/apps/daa/",
-      "source": "https://github.com/Q4036157/DAA",
-      "upstream": "https://github.com/shy3130/tickflow-stock-panel"
+      "url": "https://pxy.xyz.hr/apps/daa/"
     },
     {
       "id": "gupiaotouyan",
       "name": "股票投研",
       "summary": "A 股、美股、港股行情、财务、资讯、研报与 AI 研究",
       "status": "online",
-      "url": "https://pxy.xyz.hr/apps/gupiaotouyan/",
-      "source": "https://github.com/Q4036157/TOUYAN",
-      "upstream": "https://github.com/simonlin1212/Vibe-Research"
+      "url": "https://pxy.xyz.hr/apps/gupiaotouyan/"
     },
     {
       "id": "futures",
       "name": "智能期货",
       "summary": "国内期货多周期均线、趋势与行情状态",
       "status": "online",
-      "url": "https://pxy.xyz.hr/futures-app/",
-      "source": "https://github.com/Q4036157/PXYFUTURES"
+      "url": "https://pxy.xyz.hr/futures-app/"
     },
     {
       "id": "orderflow",
       "name": "订单流",
       "summary": "Footprint、DOM、Tape、CVD、回放与受控交易工作流",
       "status": "development_preview",
-      "url": "https://pxy.xyz.hr/apps/orderflow/",
-      "source": "https://github.com/Q4036157/PXYORDERFLOW"
+      "url": "https://pxy.xyz.hr/apps/orderflow/"
     },
     {
       "id": "plmk",
@@ -53,39 +47,30 @@
     {
       "id": "nofx",
       "name": "AI 交易",
-      "summary": "NOFX 策略、模型配置和测试网络交易工作流",
+      "summary": "AI 策略、模型配置和测试网络交易工作流",
       "status": "online",
-      "url": "https://pxy.xyz.hr/apps/nofx/",
-      "upstream": "https://github.com/NoFxAiOS/nofx"
+      "url": "https://pxy.xyz.hr/apps/nofx/"
     },
     {
       "id": "pxyvt",
       "name": "氛围交易",
-      "productName": "Vibe-Trading",
       "summary": "AI 多市场研究、策略分析、会话与券商连接工作台",
       "status": "online",
-      "url": "https://pxy.xyz.hr/apps/pxyvt/",
-      "source": "https://github.com/Q4036157/PXYVT",
-      "upstream": "https://github.com/HKUDS/Vibe-Trading"
+      "url": "https://pxy.xyz.hr/apps/pxyvt/"
     },
     {
       "id": "pxyqa",
       "name": "PXYQA 因子挖掘",
       "summary": "研究方向、因子假设、演化与量化验证",
       "status": "online",
-      "url": "https://pxy.xyz.hr/apps/pxyqa/",
-      "upstreams": [
-        "https://github.com/microsoft/RD-Agent",
-        "https://github.com/microsoft/qlib"
-      ]
+      "url": "https://pxy.xyz.hr/apps/pxyqa/"
     },
     {
       "id": "pxy-backtest",
       "name": "独立回测",
       "summary": "MT5 式可视化回测、任务隔离、事件回放与结果分析",
       "status": "platform_feature",
-      "url": "https://pxy.xyz.hr/backtest",
-      "source": "https://github.com/Q4036157/PXYBACKTEST"
+      "url": "https://pxy.xyz.hr/backtest"
     }
   ]
 }
