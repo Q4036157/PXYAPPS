@@ -1,9 +1,10 @@
-schema_version: 2
+schema_version: 3
 
 id: example-app
 name: Example Quant App
 summary: A short description of the live quantitative trading demo.
 status: planned
+status_kind: development_preview
 lifecycle: public_demo
 visibility: registered_users
 
@@ -24,7 +25,15 @@ experience:
 
 release:
   version_label: latest-verified
+  verification_scope: code_test_and_runtime_health
   updated_at: YYYY-MM-DDTHH:MM:SSZ
+
+integration:
+  catalog_registered: false
+  platform_route_registered: false
+  deployment_verified: false
+  health_verified: false
+  trading_mode: none
 
 preview:
   offered: false

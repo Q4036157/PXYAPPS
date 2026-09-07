@@ -1,61 +1,107 @@
-# PXYAPPS Quant Open-Source Demo Hub
+# PXYAPPS Quant Project Demo Hub
 
-[中文](README.md) | [Project catalog](https://pxy.xyz.hr/apps) | [DAA](https://pxy.xyz.hr/apps/daa/) | [Prediction markets](https://pxy.xyz.hr/apps/plmk/) | [Futures](https://pxy.xyz.hr/futures-app/) | [Stock research](https://pxy.xyz.hr/apps/gupiaotouyan/)
+[中文](README.md) · [Live catalog](https://pxy.xyz.hr/apps) · [Ecosystem](docs/ECOSYSTEM.md) · [Onboarding guide](docs/APP_ONBOARDING.md)
 
-PXYAPPS hosts selected and adapted open-source quantitative trading applications. The live instances demonstrate deployment, data integration, secondary development, and custom engineering capabilities.
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
+[![Catalog](https://img.shields.io/badge/catalog-online-brightgreen.svg)](https://pxy.xyz.hr/apps)
 
-DAA, the prediction-market terminal, the futures moving-average dashboard, and the stock-research workspace are currently available. Registration is required before launching an application. Each account receives three free daily actions for cost-bearing DAA analysis and backtesting features.
+PXYAPPS is the public catalog for PIXIUYUAN quantitative projects. It presents selected and adapted applications for trading research, backtesting, order flow, market analysis, and AI-assisted workflows. Business source code, account data, runtime configuration, and infrastructure records remain in their respective projects and private operations systems.
 
-Selected custom projects may also provide a shared preview to authorized clients. The developer and authorized clients view the same preview instance, which updates as saved changes are rebuilt or reloaded. It may restart or contain unfinished interfaces. A shared preview shows implementation progress and requirement alignment; it is not a final deliverable or production service. See the [development preview guide](docs/DEVELOPMENT_PREVIEWS.en.md) for the access, update, data, and delivery boundaries.
+> The catalog is publicly browsable. Features that require identity, personal configuration, or compute resources enter through the unified sign-in flow. Current availability, scope, and quotas are shown by the live platform.
 
-## DAA A-Share Terminal
+## Project matrix
+
+| Project | Main capabilities | Current form | Entry |
+| --- | --- | --- | --- |
+| DAA A-Share | Market data, screening, backtesting, valuation, and monitoring | Live demo | [Open](https://pxy.xyz.hr/apps/daa/) |
+| Stock Research | China, U.S., and Hong Kong research, financials, news, portfolios, and AI | Live demo | [Open](https://pxy.xyz.hr/apps/gupiaotouyan/) |
+| Futures | Multi-timeframe moving averages, trend state, and market alerts | Live demo | [Open](https://pxy.xyz.hr/futures-app/) |
+| Order Flow | Footprint, DOM, Tape, CVD, replay, and controlled execution workflows | Development preview | [Open](https://pxy.xyz.hr/apps/orderflow/) |
+| Prediction Markets | Market data, paper market-making, simulated fills, and model statistics | Read-only PAPER demo | [Open](https://pxy.xyz.hr/apps/plmk/) |
+| AI Trading | NOFX strategy, model configuration, and testnet trading workflow | Testnet demo | [Open](https://pxy.xyz.hr/apps/nofx/) |
+| AI Multi-Market Trading | Multi-market research, strategy analysis, sessions, and broker connections | Live demo | [Open](https://pxy.xyz.hr/apps/pxyvt/) |
+| PXYQA Factor Research | Natural-language research directions, factor evolution, and validation | Live research demo | [Open](https://pxy.xyz.hr/apps/pxyqa/) |
+| Independent Backtesting | MT5-style visual replay, isolated jobs, and result analysis | Platform feature | [Open](https://pxy.xyz.hr/backtest) |
+
+Status labels distinguish a checked live entry from a development preview, a read-only PAPER environment, and a native platform feature. They do not imply uninterrupted availability or unrestricted execution access.
+
+## Recent expansion
+
+The September 2026 catalog update adds NOFX AI Trading, Vibe-Trading multi-market workflows, PXYQA factor research, and an isolated backtest service. PXYQA connects research planning with RD-Agent, Qlib, PXYDATA snapshots, and reproducible backtests. Order-flow work remains available as an independent preview and research project while reusable Footprint/CVD layers are prepared for the production chart workspace.
+
+## Architecture at a glance
+
+```mermaid
+flowchart TB
+    U["Unified sign-in and project catalog"]
+    U --> APPS["DAA / Research / Futures / Order Flow / Prediction Markets"]
+    U --> AI["NOFX / Vibe-Trading / PXYQA"]
+    U --> UI["Backtest workspace"]
+    DATA["PXYDATA<br/>versioned data and research snapshots"] --> APPS
+    DATA --> QA["PXYQA"]
+    RD["RD-Agent"] --> QA
+    QLIB["Qlib"] --> QA
+    QA --> BT["PXYBACKTEST<br/>isolated execution"]
+    UI --> BT
+```
+
+The diagram describes product responsibilities, not a shared process or database. Applications use separate repositories, runtimes, user data, and release versions. See the [ecosystem guide](docs/ECOSYSTEM.md) for the complete boundary model.
+
+## Selected projects
+
+### DAA A-Share
+
+[Try it](https://pxy.xyz.hr/apps/daa/) · [Repository](https://github.com/Q4036157/DAA)
 
 ![DAA A-share market dashboard](assets/daa-dashboard.png)
 
-The current demo includes market dashboards, watchlists, screening, strategy backtesting, stock and sector analysis, valuation analysis, limit-up ladders, and monitoring tools.
+DAA covers dashboards, watchlists, screening, backtesting, stock and sector analysis, valuation research, limit-up ladders, and monitoring. Current quotas and available capabilities are displayed by the live application.
 
-The shared instance is intended for evaluation and may not retain user settings or task data permanently. Dedicated deployment, longer history, custom data integrations, and business-specific features are available as custom development services.
+### Order Flow
 
-## Prediction Market Terminal
+[Open preview](https://pxy.xyz.hr/apps/orderflow/) · [Public repository](https://github.com/Q4036157/PXYORDERFLOW)
 
-[Try it](https://pxy.xyz.hr/apps/plmk/) · [Browse the catalog](https://pxy.xyz.hr/apps)
+The order-flow project covers price ladders, Footprint, CVD, Tape, order-book synchronization, historical replay, and execution interaction research. The standalone app is used for previews and R&D; production accounts, orders, risk, and execution state remain under the main trading platform.
 
-The public instance shows prediction-market data, paper market-making status, simulated fills, and model statistics. It is fixed to read-only `PAPER` mode. Visitor credentials, bot controls, cancellations, configuration changes, and order actions are not exposed.
+### AI trading and factor research
 
-## Futures Moving Averages
+- [AI Trading](https://pxy.xyz.hr/apps/nofx/) tracks the NOFX upstream project and runs with isolated user configuration in a testnet experience.
+- [AI Multi-Market Trading](https://pxy.xyz.hr/apps/pxyvt/) extends Vibe-Trading with user-scoped sessions, jobs, and model configuration.
+- [PXYQA](https://pxy.xyz.hr/apps/pxyqa/) organizes research directions, factor hypotheses, Qlib validation, and isolated backtests into a traceable workflow.
 
-[Try it](https://pxy.xyz.hr/futures-app/) · [Browse the catalog](https://pxy.xyz.hr/apps)
+## Upstreams and independent deployment
 
-PXYFUTURES is a PIXIUYUAN-developed dashboard for multi-timeframe moving averages and trend state in Chinese futures markets. Platform login isolates each user's contract configuration. The public gateway blocks changes to server-wide market-data credentials.
+Selected experiences independently deploy or adapt public upstream projects:
 
-## Stock Research
+- DAA: [TickFlow Stock Panel](https://github.com/shy3130/tickflow-stock-panel)
+- Stock Research: [Vibe-Research](https://github.com/simonlin1212/Vibe-Research)
+- AI Trading: [NOFX](https://github.com/NoFxAiOS/nofx)
+- AI Multi-Market Trading: [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
+- Research workflows: [RD-Agent](https://github.com/microsoft/RD-Agent)
+- Quant research runtime: [Qlib](https://github.com/microsoft/qlib)
 
-[Try it](https://pxy.xyz.hr/apps/gupiaotouyan/) · [Browse the catalog](https://pxy.xyz.hr/apps)
+PXYAPPS and PIXIUYUAN are not affiliated with or operated by these upstream projects. Names, trademarks, source code, and assets remain governed by their respective owners, licenses, and service terms. See [NOTICE](NOTICE).
 
-The stock-research workspace is an independent Vibe-Research deployment for China A-shares, U.S. stocks, and Hong Kong stocks. It includes market review, quotes, valuation, financials, news, portfolios, report management, and AI-assisted research. Platform login isolates each user's portfolio, reports, and research records.
+## Custom development
 
-## Custom Development
-
-Quantitative trading software development covers strategies, screeners, backtesting, market and financial data pipelines, exchange or broker integrations, MT4/MT5, monitoring, alerts, reporting, AI analysis, and independent deployment of adapted open-source projects.
-
-When agreed for a custom project, an account-scoped preview can be provided during development. Preview access is authorized per project rather than protected only by an unlisted URL. Scope, acceptance criteria, delivery, and maintenance remain governed by the separately agreed written terms.
+Services include quantitative strategy engineering, data pipelines, backtesting, exchange and broker integrations, MT4/MT5, monitoring, reporting, AI research workflows, open-source adaptation, and independent deployment.
 
 - QQ: `4036157`
 - Email: `4036157@qq.com`
 - Model API relay: [zmx.xyz.hr](https://zmx.xyz.hr)
 
-## Attribution and Independence
+Account-scoped [development previews](docs/DEVELOPMENT_PREVIEWS.en.md) can be provided when agreed for a project.
 
-The DAA demo is an independent deployment and adaptation based on [TickFlow Stock Panel](https://github.com/shy3130/tickflow-stock-panel) and related TickFlow components. The prediction-market demo is independently deployed from related open-source components and a locally extended build. PXYAPPS and PIXIUYUAN are not affiliated with or operated by third-party upstream projects. Names and trademarks belong to their respective owners.
+## Repository contents
 
-This repository contains only the public catalog, presentation assets, and documentation. It does not include business source code, private data services, infrastructure configuration, credentials, or user data. Third-party projects remain governed by their own licenses and attribution requirements.
+- [`catalog/apps.json`](catalog/apps.json): machine-readable public catalog
+- [`docs/ECOSYSTEM.md`](docs/ECOSYSTEM.md): project relationships and status boundaries
+- [`docs/APP_ONBOARDING.md`](docs/APP_ONBOARDING.md): onboarding checklist
+- [`templates/app-profile.yaml`](templates/app-profile.yaml): public project profile template
+- [`DISCLAIMER.md`](DISCLAIMER.md): usage and risk notice
 
-## Risk Notice
+## Risk and license
 
-The demos are provided for software evaluation, technical research, and engineering demonstrations only. They do not constitute investment advice, return guarantees, managed trading, or custody of funds. Historical data and backtests do not guarantee future results.
+The demos are for software evaluation, technical research, and engineering demonstrations. They do not constitute investment advice, return guarantees, managed trading, or custody. Market data, indicators, AI output, and backtests may be delayed or inaccurate; historical results do not guarantee future performance. See [DISCLAIMER.md](DISCLAIMER.md).
 
-See [DISCLAIMER.md](DISCLAIMER.md) for the complete notice.
-
-## License
-
-Original catalog content, documentation, and presentation material in this repository are licensed under the [Apache License 2.0](LICENSE). Third-party projects retain their original license terms.
+Original catalog content and documentation are licensed under the [Apache License 2.0](LICENSE). Third-party materials retain their original terms.
