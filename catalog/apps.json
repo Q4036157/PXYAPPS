@@ -60,8 +60,9 @@
     },
     {
       "id": "pxyvt",
-      "name": "AI 多市场交易",
-      "summary": "多市场研究、策略分析、会话与券商连接工作台",
+      "name": "氛围交易",
+      "productName": "Vibe-Trading",
+      "summary": "AI 多市场研究、策略分析、会话与券商连接工作台",
       "status": "online",
       "url": "https://pxy.xyz.hr/apps/pxyvt/",
       "source": "https://github.com/Q4036157/PXYVT",

@@ -19,7 +19,7 @@ PXYAPPS is the public catalog for PIXIUYUAN quantitative projects. It presents s
 | Order Flow | Footprint, DOM, Tape, CVD, replay, and controlled execution workflows | Development preview | [Open](https://pxy.xyz.hr/apps/orderflow/) |
 | Prediction Markets | Market data, paper market-making, simulated fills, and model statistics | Read-only PAPER demo | [Open](https://pxy.xyz.hr/apps/plmk/) |
 | AI Trading | NOFX strategy, model configuration, and testnet trading workflow | Testnet demo | [Open](https://pxy.xyz.hr/apps/nofx/) |
-| AI Multi-Market Trading | Multi-market research, strategy analysis, sessions, and broker connections | Live demo | [Open](https://pxy.xyz.hr/apps/pxyvt/) |
+| Vibe Trading | AI-assisted multi-market research, strategy analysis, sessions, and broker connections | Live demo | [Open](https://pxy.xyz.hr/apps/pxyvt/) |
 | PXYQA Factor Research | Natural-language research directions, factor evolution, and validation | Live research demo | [Open](https://pxy.xyz.hr/apps/pxyqa/) |
 | Independent Backtesting | MT5-style visual replay, isolated jobs, and result analysis | Platform feature | [Open](https://pxy.xyz.hr/backtest) |
 
@@ -66,7 +66,7 @@ The order-flow project covers price ladders, Footprint, CVD, Tape, order-book sy
 ### AI trading and factor research
 
 - [AI Trading](https://pxy.xyz.hr/apps/nofx/) tracks the NOFX upstream project and runs with isolated user configuration in a testnet experience.
-- [AI Multi-Market Trading](https://pxy.xyz.hr/apps/pxyvt/) extends Vibe-Trading with user-scoped sessions, jobs, and model configuration.
+- [Vibe Trading](https://pxy.xyz.hr/apps/pxyvt/) extends Vibe-Trading as an AI-assisted workspace for multi-market research, strategy analysis, and broker connections, with user-scoped sessions, jobs, and model configuration.
 - [PXYQA](https://pxy.xyz.hr/apps/pxyqa/) organizes research directions, factor hypotheses, Qlib validation, and isolated backtests into a traceable workflow.
 
 ## Upstreams and independent deployment
@@ -76,7 +76,7 @@ Selected experiences independently deploy or adapt public upstream projects:
 - DAA: [TickFlow Stock Panel](https://github.com/shy3130/tickflow-stock-panel)
 - Stock Research: [Vibe-Research](https://github.com/simonlin1212/Vibe-Research)
 - AI Trading: [NOFX](https://github.com/NoFxAiOS/nofx)
-- AI Multi-Market Trading: [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
+- Vibe Trading: [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
 - Research workflows: [RD-Agent](https://github.com/microsoft/RD-Agent)
 - Quant research runtime: [Qlib](https://github.com/microsoft/qlib)
 

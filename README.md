@@ -20,7 +20,7 @@ PXYAPPS 是貔貅元量化项目的公开介绍与在线体验目录。这里展
 | 订单流 | Footprint、DOM、Tape、CVD、回放与受控交易工作流 | 开发预览 | [打开](https://pxy.xyz.hr/apps/orderflow/) |
 | 预测市场量化终端 | 预测市场行情、模拟做市、模拟成交与模型统计 | 只读 PAPER 体验 | [打开](https://pxy.xyz.hr/apps/plmk/) |
 | AI 交易 | NOFX 策略、模型配置和测试网络交易工作流 | Testnet 在线体验 | [打开](https://pxy.xyz.hr/apps/nofx/) |
-| AI 多市场交易 | 多市场研究、策略分析、会话与券商连接工作台 | 在线体验 | [打开](https://pxy.xyz.hr/apps/pxyvt/) |
+| 氛围交易 | AI 多市场研究、策略分析、会话与券商连接工作台 | 在线体验 | [打开](https://pxy.xyz.hr/apps/pxyvt/) |
 | PXYQA 因子挖掘 | 自然语言研究方向、因子假设、演化与量化验证 | 在线研究体验 | [打开](https://pxy.xyz.hr/apps/pxyqa/) |
 | 独立回测 | MT5 式可视化回测、任务隔离、事件回放与结果分析 | 平台内功能 | [打开](https://pxy.xyz.hr/backtest) |
 
@@ -35,7 +35,7 @@ PXYAPPS 是貔貅元量化项目的公开介绍与在线体验目录。这里展
 
 2026 年 9 月项目目录完成了一轮扩展：
 
-- 增加 NOFX「AI 交易」和 Vibe-Trading「AI 多市场交易」体验。
+- 增加 NOFX「AI 交易」和 Vibe-Trading「氛围交易」体验。
 - 增加 PXYQA 因子挖掘工作区，并接入 RD-Agent、Qlib 和 PXYDATA 研究链路。
 - 将回测计算拆成独立任务服务，平台保留统一创建、进度和结果界面。
 - 订单流继续作为独立体验与研发项目，同时将通用 Footprint/CVD 能力接入生产 K 线规划。
@@ -52,7 +52,7 @@ flowchart TB
     U --> OF["订单流"]
     U --> PM["预测市场"]
     U --> NOFX["AI 交易"]
-    U --> VT["AI 多市场交易"]
+    U --> VT["氛围交易"]
     U --> QA["PXYQA 因子挖掘"]
     U --> BTUI["独立回测界面"]
 
@@ -87,7 +87,7 @@ flowchart TB
 ### AI 交易与多市场工作台
 
 - [AI 交易](https://pxy.xyz.hr/apps/nofx/) 基于 NOFX 上游项目持续跟踪，在线体验限定测试网络和隔离的用户配置。
-- [AI 多市场交易](https://pxy.xyz.hr/apps/pxyvt/) 基于 Vibe-Trading 扩展，按用户隔离会话、任务和个人模型配置。
+- [氛围交易](https://pxy.xyz.hr/apps/pxyvt/) 基于 Vibe-Trading 扩展，是面向多市场研究、策略分析和券商连接的 AI 工作台；会话、任务和个人模型配置按用户隔离。
 
 ### PXYQA 因子挖掘
 
@@ -102,7 +102,7 @@ PXYQA 将研究方向、因子假设、实验演化、Qlib 验证和独立回测
 - DAA：[TickFlow Stock Panel](https://github.com/shy3130/tickflow-stock-panel)
 - 股票投研：[Vibe-Research](https://github.com/simonlin1212/Vibe-Research)
 - AI 交易：[NOFX](https://github.com/NoFxAiOS/nofx)
-- AI 多市场交易：[Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
+- 氛围交易：[Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
 - 研究工作流：[RD-Agent](https://github.com/microsoft/RD-Agent)
 - 量化研究运行时：[Qlib](https://github.com/microsoft/qlib)
 
